@@ -1,0 +1,10 @@
+{
+  "name": "Архитектор Сценария — 100 Мечтаний",
+  "short_name": "Сценарий",
+  "description": "Тренажер осознанного планирования: 5 мечт бесплатно, 100 мечтаний и сценарий жизни в PRO",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ee",
+  "theme_color": "#144434",
+  "orientation": "portrait"
+}
